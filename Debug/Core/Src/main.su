@@ -1,0 +1,6 @@
+../Core/Src/main.c:70:5:main	16	static
+../Core/Src/main.c:125:6:SystemClock_Config	88	static
+../Core/Src/main.c:171:13:MX_DAC_Init	16	static
+../Core/Src/main.c:211:13:MX_GPIO_Init	16	static
+../Core/Src/main.c:232:6:tone_play	24	static
+../Core/Src/main.c:281:6:Error_Handler	4	static,ignoring_inline_asm
